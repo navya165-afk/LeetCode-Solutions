@@ -15,3 +15,15 @@ My journey of learning Data Structures and Algorithms through LeetCode.
 ## Progress
 Solutions are organized problem-wise, with explanations and complexity analysis.
 
+
+<!---LeetCode Topics Start-->
+# LeetCode Topics
+## Array
+|  |
+| ------- |
+| [0001-two-sum](https://github.com/navya165-afk/LeetCode-Solutions/tree/master/0001-two-sum) |
+## Hash Table
+|  |
+| ------- |
+| [0001-two-sum](https://github.com/navya165-afk/LeetCode-Solutions/tree/master/0001-two-sum) |
+<!---LeetCode Topics End-->
